@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải Guidea cho Windows</title>
+<meta name="description" content="Guidea là chú chuột lang chỉ đường mua sắm trên Windows. Tải bộ cài, mở lên là dùng được AI, không cần nhập khóa.">
+<meta property="og:title" content="Tải Guidea cho Windows">
+<meta property="og:description" content="Chú chuột lang chỉ đường mua sắm trên Windows.">
+<meta property="og:image" content="assets/guidea.png">
+<link rel="icon" href="assets/icon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Patrick+Hand&family=Be+Vietnam+Pro:wght@400;600;700&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #EEF3F9; --surface: #F8FAFD; --sky: #B5CEEB; --sky-ink: #162644;
+  --ink: #162644; --muted: #45526B; --line: #C9D5E4;
+  --coral: #F57E6F; --on-coral: #162644; --coral-ink: #A63A2C; --leaf: #2E7A33;
+  --shadow: 0 1px 2px rgb(22 38 68 / .08), 0 8px 24px rgb(22 38 68 / .06);
+  --display: "Anton", Impact, sans-serif;
+  --body: "Be Vietnam Pro", system-ui, sans-serif;
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px;
+  --fast: 120ms; --short: 220ms; --long: 420ms; --ease: cubic-bezier(.16,1,.3,1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0E1729; --surface: #162644; --sky: #223A63; --sky-ink: #E8EEF7;
+    --ink: #E8EEF7; --muted: #B3C2D8; --line: #2C426A;
+    --coral-ink: #FF9C8F; --leaf: #7CC870; --shadow: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) { :root { --fast: 0ms; --short: 0ms; --long: 0ms; } }
+
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.6 var(--body); }
+a { color: inherit; text-underline-offset: 3px }
+img { max-width: 100%; height: auto; display: block }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px }
+.wrap { width: min(1120px, 100% - 32px); margin-inline: auto }
+.num { font-variant-numeric: tabular-nums }
+
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; text-decoration: none; min-height: 44px }
+.brand img { width: 36px; height: 36px; border-radius: 9px }
+.top nav a { font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px }
+
+.hero { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: 48px; align-items: center; padding-block: 40px 72px }
+h1 { font: 400 clamp(44px, 7vw, 84px)/1.04 var(--display); letter-spacing: -.01em; margin: 0 0 20px; text-wrap: balance }
+h1 em { font-style: normal; color: var(--coral-ink) }
+.lede { font-size: 19px; color: var(--muted); max-width: 46ch; margin: 0 0 32px }
+.ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: var(--r-md);
+  background: var(--coral); color: var(--on-coral); font-weight: 700; font-size: 18px; text-decoration: none;
+  box-shadow: 0 3px 0 #C85A4C; transition: transform var(--fast) var(--ease), box-shadow var(--fast) var(--ease) }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 5px 0 #C85A4C }
+.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #C85A4C }
+.btn svg { width: 22px; height: 22px; flex: none }
+.ctas small { color: var(--muted); font-size: 14px }
+.link { font-weight: 600; min-height: 44px; display: inline-flex; align-items: center }
+
+.stall { position: relative; background: var(--sky); border-radius: var(--r-lg); padding: 64px 32px 32px; overflow: hidden }
+.stall::before { content: ""; position: absolute; inset: 0 0 auto; height: 36px;
+  background: repeating-linear-gradient(90deg, var(--coral) 0 44px, #FBEDE3 44px 88px);
+  -webkit-mask: radial-gradient(22px 14px at 22px 36px, #0000 98%, #000) 0 0 / 44px 100% repeat-x;
+          mask: radial-gradient(22px 14px at 22px 36px, #0000 98%, #000) 0 0 / 44px 100% repeat-x }
+.stall img { width: min(360px, 100%); margin-inline: auto; border-radius: 22%; box-shadow: 0 18px 40px rgb(22 38 68 / .25) }
+.stall .tag { position: absolute; right: 20px; bottom: 20px; transform: rotate(-4deg); background: #FBF6EC; color: #2A231C;
+  font: 400 22px/1 "Patrick Hand", "Comic Sans MS", cursive; padding: 10px 18px 10px 26px; border-radius: 6px;
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%); box-shadow: 0 2px 0 #2A231C }
+
+section { padding-block: 72px }
+h2 { font: 400 clamp(32px, 4.4vw, 48px)/1.1 var(--display); letter-spacing: -.005em; margin: 0 0 16px; text-wrap: balance }
+.sub { color: var(--muted); max-width: 60ch; margin: 0 0 36px }
+
+.shot { margin: 0 }
+.shot img { border-radius: var(--r-lg); border: 1px solid var(--line); box-shadow: var(--shadow); width: 100% }
+.shot figcaption { color: var(--muted); font-size: 15px; margin-top: 12px }
+.shots { display: grid; grid-template-columns: 1fr minmax(0, 390px); gap: 24px; align-items: start }
+
+.steps { display: grid; grid-template-columns: 340px 1fr; gap: 48px; border-top: 1px solid var(--line) }
+.steps ol { list-style: none; margin: 0; padding: 0; counter-reset: s }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 16px; padding-block: 20px; border-bottom: 1px solid var(--line) }
+.steps li:first-child { padding-top: 0 }
+.steps li::before { content: counter(s); width: 40px; height: 40px; border-radius: 50%; background: var(--leaf); color: #F7F0E2;
+  display: grid; place-items: center; font: 400 20px/1 var(--display) }
+.steps h3 { margin: 4px 0 6px; font-size: 19px; font-weight: 700 }
+.steps p { margin: 0; color: var(--muted) }
+kbd, .ui { font: 600 .92em var(--body); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; color: var(--ink); overflow-wrap: anywhere }
+
+.facts { background: var(--surface); border-radius: var(--r-lg); padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; box-shadow: var(--shadow) }
+dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 14px 24px }
+dt { color: var(--muted); font-size: 15px; padding-top: 2px }
+dd { margin: 0; font-weight: 600; min-width: 0 }
+.hash { display: flex; gap: 8px; align-items: flex-start; flex-wrap: wrap }
+.hash code { font: 500 13px/1.5 ui-monospace, Consolas, monospace; word-break: break-all; flex: 1 1 220px }
+.copy { min-height: 44px; padding: 0 14px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--page); color: var(--ink);
+  font: 600 14px var(--body); cursor: pointer; transition: transform var(--fast) var(--ease) }
+.copy:hover { border-color: var(--muted) }
+.copy:active { transform: scale(.97) }
+.facts ul { margin: 0; padding-left: 20px }
+.facts li + li { margin-top: 10px }
+.facts h3 { margin: 0 0 14px; font-size: 19px }
+
+.limits { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; border-top: 1px solid var(--line); padding-top: 32px }
+.limits p { margin: 0 0 16px; max-width: 52ch }
+.limits strong { color: var(--ink) }
+
+footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between }
+
+.rise { animation: rise var(--long) var(--ease) both }
+.rise:nth-child(2) { animation-delay: 60ms } .rise:nth-child(3) { animation-delay: 120ms } .rise:nth-child(4) { animation-delay: 180ms }
+@keyframes rise { from { opacity: 0; transform: translateY(12px) } }
+
+@media (max-width: 860px) {
+  .hero, .shots, .steps, .facts, .limits { grid-template-columns: minmax(0,1fr) }
+  .hero { gap: 32px; padding-block: 16px 56px }
+  .steps { gap: 24px }
+  section { padding-block: 56px }
+  .facts { padding: 24px }
+}
+@media (max-width: 420px) {
+  dl { grid-template-columns: 1fr; gap: 4px }
+  dd { margin-bottom: 12px }
+  .btn { width: 100%; justify-content: center }
+}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="36" height="36">Guidea</a>
+  <nav aria-label="Trên trang này"><a href="#cai-dat">Cách cài</a></nav>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <div>
+      <h1 class="rise">Chuột lang chỉ đường <em>mua sắm</em> trên Windows</h1>
+      <p class="lede rise">Bạn gõ món cần mua và ngân sách. Guidea mở cửa hàng, đọc giá đang hiện trên màn hình rồi khoanh chỗ cần bấm. AI có sẵn trong bản cài, mở lên là dùng, không cần nhập khóa.</p>
+      <div class="ctas rise">
+        <a class="btn" href="https://github.com/golducker/guidea-download/releases/download/v0.1.0-1674a1e/Guidea-Setup-0.1.0.exe" download>
+          <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 144v64a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8v-64a8 8 0 0 1 16 0v56h160v-56a8 8 0 0 1 16 0Zm-101.66 5.66a8 8 0 0 0 11.32 0l40-40a8 8 0 0 0-11.32-11.32L136 124.69V32a8 8 0 0 0-16 0v92.69L93.66 98.34a8 8 0 0 0-11.32 11.32Z"/></svg>
+          Tải bộ cài cho Windows
+        </a>
+        <small class="num">115 MB · Windows 10/11 64 bit</small>
+      </div>
+    </div>
+    <div class="stall rise">
+      <img src="assets/guidea.png" alt="Linh vật Guidea: chú chuột lang đeo kính đứng trước quầy chợ" width="720" height="720">
+      <span class="tag">Đây nè!</span>
+    </div>
+  </div>
+
+  <section class="wrap" aria-labelledby="h-thuc">
+    <h2 id="h-thuc">Ảnh chụp từ bản cài này</h2>
+    <p class="sub">Hai ảnh dưới đây chụp từ đúng bộ cài trên trang, chạy trên một hồ sơ Windows mới.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="assets/home.png" alt="Màn hình chính Guidea: phố chợ minh họa, ô nhập yêu cầu “tai nghe có mic dưới 200k” và nút Bắt đầu chỉ đường" loading="lazy">
+        <figcaption>Màn hình chính. Gõ món cần mua, có thể mở thêm bộ lọc giá và nhu cầu.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/guide.png" alt="Khung hướng dẫn Bước 2: bấm vào thanh địa chỉ, gõ tiki.vn rồi nhấn Enter" loading="lazy">
+        <figcaption>Khung hướng dẫn nổi ở góc màn hình, chỉ từng bước một.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap steps" id="cai-dat" aria-labelledby="h-cai">
+    <div>
+      <h2 id="h-cai">Cài trong hai phút</h2>
+      <p class="sub">Không cần tài khoản, không cần khóa API, không cần mở terminal.</p>
+    </div>
+    <ol>
+      <li><div><h3>Tải và mở bộ cài</h3><p>Mở tệp vừa tải. Bộ cài tự cài vào tài khoản Windows của bạn rồi mở Guidea, không hỏi thư mục và không cần quyền quản trị.</p></div></li>
+      <li><div><h3>Nếu Windows chặn, chọn Run anyway</h3><p>Bộ cài chưa có chữ ký số nên SmartScreen có thể hiện <span class="ui">Windows protected your PC</span>. Chọn <span class="ui">More info</span> rồi <span class="ui">Run anyway</span>. Muốn chắc tệp đúng, đối chiếu mã SHA-256 ở dưới.</p></div></li>
+      <li><div><h3>Đọc thông báo rồi chọn Đồng ý</h3><p>Lần đầu mở, Guidea hỏi quyền đọc cửa sổ đang mở. Nội dung được che thông tin riêng trước khi gửi đi phân tích.</p></div></li>
+      <li><div><h3>Thử một món</h3><p>Gõ <span class="ui">tai nghe có mic dưới 200k</span>, bấm <span class="ui">Bắt đầu chỉ đường</span>, chọn Tiki rồi làm theo vòng khoanh. Nhấn <kbd>Esc</kbd> để dừng.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-tep">
+    <div class="facts">
+      <div>
+        <h2 id="h-tep" style="font-size:clamp(28px,3.4vw,36px)">Thông tin tệp</h2>
+        <dl>
+          <dt>Tệp</dt><dd>Guidea-Setup-0.1.0.exe</dd>
+          <dt>Dung lượng</dt><dd class="num">115 MB</dd>
+          <dt>Phiên bản</dt><dd class="num">0.1.0 · bản dựng 1674a1e</dd>
+          <dt>SHA-256</dt>
+          <dd class="hash"><code id="sha">ab854d3c3993894f92de7662a75a3d057b6f30824abff745be65907e368b3cae</code><button class="copy" type="button" data-copy="sha">Chép mã</button></dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Máy cần có</h3>
+        <ul><li>Windows 10 hoặc 11, 64 bit</li><li>Kết nối Internet để gọi AI</li><li>Chrome, Edge hoặc Cốc Cốc. Windows đã có sẵn Edge.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-gioi">
+    <h2 id="h-gioi">Guidea chỉ đường, bạn tự quyết</h2>
+    <div class="limits"><div><p><strong>Dừng ở nút Thêm vào giỏ.</strong> Guidea khoanh nút đó để bạn tự bấm nếu đúng món. Mua ngay, Đặt hàng và Thanh toán nằm ngoài phần hướng dẫn.</p><p><strong>Giá lấy từ màn hình.</strong> Guidea đọc giá đang hiện trong cửa sổ trên máy bạn, không dùng giá do AI tự đưa ra.</p></div><div><p><strong>Che thông tin riêng trước khi gửi.</strong> Nội dung gửi tới AI đã được che. Guidea không đăng nhập hộ bạn và không vượt CAPTCHA.</p><p><strong>Nhấn Esc để dừng</strong> bất cứ lúc nào.</p></div></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Guidea · Bài dự thi, bản dành cho ban giám khảo</span>
+  <span class="num">Cập nhật 02/12/2026</span>
+</footer>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+  const text = document.getElementById(b.dataset.copy).textContent.trim();
+  try { await navigator.clipboard.writeText(text); b.textContent = 'Đã chép'; }
+  catch { getSelection().selectAllChildren(document.getElementById(b.dataset.copy)); b.textContent = 'Đã chọn, nhấn Ctrl+C'; }
+  setTimeout(() => b.textContent = 'Chép mã', 2000);
+}));
+</script>
+</body>
+</html>
